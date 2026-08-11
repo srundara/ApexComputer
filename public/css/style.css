@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero-placeholder {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #e9ecef;
+    border-radius: 15px;
+}
+
+.hero-placeholder h2 {
+    font-size: 100px;
+}
+
+.category-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.product-image {
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fa;
+    font-size: 80px;
+}
+
+.card {
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
