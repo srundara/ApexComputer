@@ -2,6 +2,38 @@ body {
     font-family: Arial, sans-serif;
 }
 
+.announcement-bar {
+    padding: 0.65rem 1rem;
+    color: #fff;
+    background: linear-gradient(90deg, #0d6efd, #084298);
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+}
+
+.announcement-bar marquee {
+    display: block;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.announcement-item {
+    margin: 0 0.75rem;
+}
+
+.announcement-divider {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.announcement-link {
+    color: #fff;
+    text-decoration: none;
+}
+
+.announcement-link:hover {
+    color: #cfe2ff;
+    text-decoration: underline;
+}
+
 .hero-placeholder {
     min-height: 300px;
     display: flex;
