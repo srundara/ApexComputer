@@ -23,6 +23,7 @@ app.use(session({
 // expose session info to views
 app.use((req, res, next) => {
     res.locals.isAdmin = !!(req.session && req.session.isAdmin);
+    res.locals.req = req;
     next();
 });
 
