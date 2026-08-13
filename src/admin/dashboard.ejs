@@ -11,42 +11,50 @@
     <%- include('../navbar') %>
 
     <div class="container py-5">
-        <div class="d-flex justify-content-between align-items-center mb-4">
-            <h1 class="h3">Admin Dashboard</h1>
-            <a href="/admin/logout" class="btn btn-outline-secondary">Logout</a>
-        </div>
+        <div class="row">
+            <aside class="col-md-3 mb-4">
+                <%- include('./sidebar') %>
+            </aside>
 
-        <div class="row g-3">
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">Content</h5>
-                        <p class="card-text">Edit homepage content and announcement bar.</p>
-                        <a href="/admin/products" class="btn btn-primary">Open Editor</a>
-                    </div>
+            <main class="col-md-9">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1 class="h3">Admin Dashboard</h1>
+                    <a href="/admin/logout" class="btn btn-outline-secondary">Logout</a>
                 </div>
-            </div>
 
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">Products</h5>
-                        <p class="card-text">Manage products (add/edit/remove).</p>
-                        <a href="/admin/products" class="btn btn-primary">Manage Products</a>
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Content</h5>
+                                <p class="card-text">Edit homepage content and announcement bar.</p>
+                                <a href="/admin/products" class="btn btn-primary">Open Editor</a>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
 
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">Users</h5>
-                        <p class="card-text">View admin users and activity.</p>
-                        <a href="#" class="btn btn-primary disabled">View Users</a>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Products</h5>
+                                <p class="card-text">Manage products (add/edit/remove).</p>
+                                <a href="/admin/products" class="btn btn-primary">Manage Products</a>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
 
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Users</h5>
+                                <p class="card-text">View admin users and activity.</p>
+                                <a href="#" class="btn btn-primary disabled">View Users</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
         </div>
     </div>
 

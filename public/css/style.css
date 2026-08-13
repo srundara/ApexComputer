@@ -34,6 +34,28 @@ body {
     text-decoration: underline;
 }
 
+/* Admin sidebar */
+.admin-sidebar {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.admin-sidebar .nav-link {
+    color: #212529;
+    margin-bottom: 0.25rem;
+}
+
+.admin-sidebar .nav-link.active {
+    background-color: #0d6efd;
+    color: #fff !important;
+}
+
+.admin-sidebar .nav-link.text-danger {
+    color: #dc3545;
+}
+
+
 .hero-placeholder {
     min-height: 300px;
     display: flex;

@@ -1,0 +1,9 @@
+<div class="admin-sidebar">
+    <nav class="nav flex-column nav-pills">
+        <a class="nav-link <% if (req && req.path === '/admin') { %>active<% } %>" href="/admin">Dashboard</a>
+        <a class="nav-link <% if (req && req.path.startsWith('/admin/products')) { %>active<% } %>" href="/admin/products">Products</a>
+        <a class="nav-link" href="/admin/content">Content</a>
+        <a class="nav-link" href="/admin/users">Users</a>
+        <a class="nav-link text-danger mt-3" href="/admin/logout">Logout</a>
+    </nav>
+</div>
